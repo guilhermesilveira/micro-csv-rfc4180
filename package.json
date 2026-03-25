@@ -12,20 +12,30 @@
       "types": "./dist/index.d.ts"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc",
     "test": "npx tsx tests/index.test.ts",
     "prepublishOnly": "npm run build && npm test"
   },
-  "keywords": ["csv", "rfc4180", "parser", "serializer", "zero-dependency"],
+  "keywords": [
+    "csv",
+    "rfc4180",
+    "parser",
+    "serializer",
+    "zero-dependency"
+  ],
   "author": "Guilherme Silveira",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/guilhermesilveira/micro-csv-rfc4180.git"
+    "url": "git+https://github.com/guilhermesilveira/micro-csv-rfc4180.git"
   },
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
     "@types/node": "^22.0.0",
     "tsx": "^4.19.2",
