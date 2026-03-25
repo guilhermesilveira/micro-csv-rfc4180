@@ -1,5 +1,5 @@
 {
-  "name": "micro-csv-rfc4180",
+  "name": "@guilhermesilveira/csv-rfc4180",
   "version": "1.0.0",
   "description": "Minimal RFC 4180 CSV parser and serializer. Zero dependencies.",
   "type": "module",
